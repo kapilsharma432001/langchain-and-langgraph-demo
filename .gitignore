@@ -1,0 +1,49 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+ENV/
+.venv-*/
+.python-version
+
+# Credentials and local configuration
+.env
+.env.*
+!.env.example
+.envrc
+.secrets/
+secrets/
+secrets.*
+credentials*.json
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Python caches, packaging and test output
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage*
+htmlcov/
+.ipynb_checkpoints/
+
+# Local models, databases and logs
+.ollama/
+*.gguf
+*.safetensors
+*.sqlite*
+*.db
+*.log
+
+# Editor and OS files
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
